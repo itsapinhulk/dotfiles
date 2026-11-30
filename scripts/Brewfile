@@ -26,3 +26,4 @@ brew "uv"
 brew "wget"
 brew "zip"
 brew "oven-sh/bun/bun", trusted: true
+cask "yaak"
