@@ -21,6 +21,7 @@
         "max_content_width": 3000.0,
         "dock": "bottom",
         "default_height": 640,
+        "expand_terminal_card": false
     },
     // Edit predictions
     "edit_predictions": {
