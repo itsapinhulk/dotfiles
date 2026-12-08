@@ -122,7 +122,7 @@ if command -v jj &> /dev/null; then
 fi
 
 # Set default editor
-EDITOR=nvim
+export EDITOR=nvim
 
 # Set colorful prompt, run `colorgrid` see color values.
 _USERNAME_COLOR='\[\033[01;38;05;196m\]'   # red
